@@ -28,5 +28,6 @@ table {
     box-sizing: border-box;
     margin: 4px 0;
   }
+  table { width: 100%; }
   th, td { padding: 5px; }
 }

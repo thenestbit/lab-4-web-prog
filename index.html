@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прогноз погоды</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="weather.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Прогноз погоды</h1>
+    <form id="city-form" hidden>
+      <label for="city">Город</label>
+      <input id="city" list="cities" autocomplete="off" aria-describedby="city-error">
+      <datalist id="cities"></datalist>
+      <button>Добавить</button>
+      <div id="city-error" role="alert"></div>
+    </form>
+    <section id="forecast" hidden>
+      <h2>Прогноз на три дня</h2>
+      <label for="places">Местоположение</label>
+      <select id="places"></select>
+      <button type="button" id="refresh">Обновить</button>
+    </section>
+    <p id="status" role="status"></p>
+    <table hidden>
+      <thead><tr><th>Дата</th><th>Мин., °C</th><th>Макс., °C</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </main>
+</body>
+</html>
